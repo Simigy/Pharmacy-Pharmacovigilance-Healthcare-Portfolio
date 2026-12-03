@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dr. Sherif Ibrahim Mourice — Pharmacist & Pharmacovigilance Specialist based in Cairo, Egypt. 25+ years in pharmacy, health reporting and patient safety." />
+  <meta name="author" content="Dr. Sherif Ibrahim Mourice" />
+
+  <!-- Open Graph (for LinkedIn / social sharing) -->
+  <meta property="og:title" content="Dr. Sherif Ibrahim Mourice — Pharmacist &amp; Pharmacovigilance Specialist" />
+  <meta property="og:description" content="Pharmacist &amp; Pharmacovigilance Specialist — 25+ years in pharmacy, health reporting and patient safety." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://simigy.github.io/Pharmacy-Pharmacovigilance-Healthcare-Portfolio/" />
+
+  <!-- Fonts used by style.css (Sora headings, Inter body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Lets CSS hide reveal-on-scroll content only while JavaScript is working.
+       Failsafe: if script hasn't finished within 3s, show everything. -->
+  <script>
+    document.documentElement.classList.add('js');
+    setTimeout(function () {
+      if (!window.__portfolioReady) document.documentElement.classList.remove('js');
+    }, 3000);
+  </script>
+  <title>Dr. Sherif Ibrahim Mourice | Pharmacist &amp; Pharmacovigilance Specialist</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Apply saved / system theme before first paint (prevents a white flash in dark mode) -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      var dark = t ? t === 'dark' : (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.body.setAttribute('data-theme', 'dark');
+    })();
+  </script>
+
+  <!-- Skip to content (accessibility) -->
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- ============================================
+       NAVBAR
+       ============================================ -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+
+      <a href="#hero" class="logo">Sherif<span class="logo-dot">.</span></a>
+
+      <nav id="navMenu" class="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#hero"          class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#about"         class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#pv"            class="nav-link">Pharmacovigilance</a></li>
+          <li class="nav-item"><a href="#experience"    class="nav-link">Experience</a></li>
+          <li class="nav-item"><a href="#credentials"   class="nav-link">Education</a></li>
+          <li class="nav-item"><a href="#contact"       class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+
+        <button id="themeToggle" class="theme-toggle" aria-label="Switch theme">
+          <svg class="icon icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor" stroke-width="2"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor" stroke-width="2"
+               stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4" />
+            <line x1="12" y1="2"  x2="12" y2="4"  />
+            <line x1="12" y1="20" x2="12" y2="22" />
+            <line x1="4"  y1="12" x2="2"  y2="12" />
+            <line x1="22" y1="12" x2="20" y2="12" />
+            <line x1="19.07" y1="4.93"  x2="17.66" y2="6.34"  />
+            <line x1="6.34"  y1="17.66" x2="4.93"  y2="19.07" />
+            <line x1="19.07" y1="19.07" x2="17.66" y2="17.66" />
+            <line x1="6.34"  y1="6.34"  x2="4.93"  y2="4.93"  />
+          </svg>
+        </button>
+
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============================================
+         HERO
+         ============================================ -->
+    <section id="hero" class="hero">
+      <div class="container hero-content">
+
+        <p class="hero-greeting">Dr. Sherif Ibrahim Mourice</p>
+        <h1 class="hero-name">Sherif Ibrahim Mourice</h1>
+        <h2 class="hero-title">Pharmacist &amp; Pharmacovigilance Specialist</h2>
+        <p class="hero-text">
+          <strong>25+ years in pharmacy, health reporting and patient
+          safety.</strong> Community pharmacy manager for over two decades,
+          and a freelance pharmacovigilance pharmacist since February 2020 —
+          preparing Risk Management Plans, safety reports and case reports
+          for pharmaceutical products.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#experience" class="btn btn-primary">View My Experience</a>
+          <a href="#contact"  class="btn btn-secondary">Contact Me</a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/Simigy"      target="_blank" rel="noopener" aria-label="GitHub" class="social-link">
+            <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.55v-2.06c-3.2.7-3.87-1.4-3.87-1.4-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.14c0 .3.21.66.8.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/>
+            </svg>
+          </a>
+          <a href="https://linkedin.com/in/simigy" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
+            <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
+            </svg>
+          </a>
+          <a href="mailto:sim_igy@yahoo.com"       aria-label="Email" class="social-link">
+            <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                 width="22" height="22">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-10 5L2 7"/>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         THREE PILLARS — Pharmacy, Pharmacovigilance, Healthcare
+         All three together, under the hero title.
+         ============================================ -->
+    <section id="pillars" class="section skills">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-tag">Three Pillars</span>
+          <h2 class="section-title">Pharmacy, Pharmacovigilance &amp; Healthcare</h2>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <h3 class="skill-category">Pharmacy</h3>
+            <ul class="skill-list">
+              <li class="skill-item">Community pharmacy practice and pharmacy management — 25+ years, Pharmacy Manager Jul 2004–Feb 2026.</li>
+              <li class="skill-item">Patient counselling and medicines information in community pharmacies.</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-category">Pharmacovigilance</h3>
+            <ul class="skill-list">
+              <li class="skill-item">Drug safety at GXP Solutions since Feb 2020 — more than 50 RMPs, PBRER/PSUR, ICSR, MedDRA and signal management.</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-category">Healthcare</h3>
+            <ul class="skill-list">
+              <li class="skill-item">Health reporting, patient safety and therapeutic nutrition (Professional Diploma in Therapeutic Nutrition, FTRI 2018) — the thread that connects pharmacy practice and drug safety.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         ABOUT
+         ============================================ -->
+    <section id="about" class="section about">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-tag">About</span>
+          <h2 class="section-title">Get to know me</h2>
+        </div>
+
+        <div class="about-grid">
+
+          <div class="about-text">
+            <img src="assets/images/profile.jpg" alt="Portrait of Dr. Sherif Ibrahim Mourice"
+                 class="about-photo" width="220" height="220" />
+
+            <p class="about-paragraph">
+              I'm a <strong>pharmacist</strong> based in Cairo, Egypt, with
+              <strong>over 25 years of professional experience since
+              January 2001</strong>. I managed community pharmacies from
+              July 2004 to February 2026, and I have worked as a freelance
+              pharmacovigilance pharmacist at GXP Solutions since
+              February 2020.
+            </p>
+            <p class="about-paragraph">
+              My work is health-data collection and analysis, and
+              evidence-based technical reporting: Risk Management Plans,
+              periodic safety reports, individual case safety reports,
+              MedDRA coding and signal management. My strongest working
+              language after Arabic is written English — I write reports,
+              not headlines.
+            </p>
+            <p class="about-paragraph">
+              <strong>Languages:</strong> Arabic (native), English
+              (Very Good).
+            </p>
+
+            <div class="about-recommendation">
+              <p class="about-recommendation-text">
+                Also: <strong>Front-End Development — React, A/B testing,
+                Shopify.</strong> I build A/B test variations and React
+                interfaces for e-commerce brands.
+              </p>
+              <p class="about-recommendation-meta">
+                <a href="https://simigy.github.io/CodeAlpha_Portfolio/" target="_blank" rel="noopener">See my Development portfolio →</a>
+              </p>
+            </div>
+
+            <a href="assets/Sherif_Ibrahim_CV_ATS.pdf" class="btn btn-outline" download>
+              Download CV
+            </a>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number">25+</span>
+              <span class="stat-label">Years Total Experience — since January 2001 (UVP profile total: 25.77 years)</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">50+</span>
+              <span class="stat-label">Risk Management Plans (RMPs) Prepared</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">6+</span>
+              <span class="stat-label">Years in Pharmacovigilance — GXP Solutions, since February 2020</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         PHARMACOVIGILANCE
+         ============================================ -->
+    <section id="pv" class="section skills">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-tag">Pharmacovigilance</span>
+          <h2 class="section-title">What I do in drug safety</h2>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <h3 class="skill-category">Safety Reporting</h3>
+            <ul class="skill-list">
+              <li class="skill-item">Individual Case Safety Reports (ICSR)</li>
+              <li class="skill-item">Periodic Benefit-Risk Evaluation Reports (PBRER)</li>
+              <li class="skill-item">Periodic Safety Update Reports (PSUR)</li>
+              <li class="skill-item">ADR triage — seriousness, causality, expectedness, reportability</li>
+              <li class="skill-item">Safety communications</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-category">Risk Management</h3>
+            <ul class="skill-list">
+              <li class="skill-item">More than 50 Risk Management Plans (RMPs)</li>
+              <li class="skill-item">Signal management</li>
+              <li class="skill-item">MedDRA coding</li>
+              <li class="skill-item">Literature and social-media screening</li>
+              <li class="skill-item">Pharmacovigilance quality systems</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-category">Health Reporting &amp; Analysis</h3>
+            <ul class="skill-list">
+              <li class="skill-item">Health-data collection and analysis</li>
+              <li class="skill-item">Evidence-based technical reporting</li>
+              <li class="skill-item">Therapeutic nutrition — Professional Diploma, FTRI (2018)</li>
+              <li class="skill-item">Community pharmacy practice — 20+ years</li>
+              <li class="skill-item">Patient counselling and medicines information</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         CASE STUDIES — pharmacovigilance work
+         ============================================ -->
+    <section id="case-studies" class="section case-studies">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-tag">Case Studies</span>
+          <h2 class="section-title">Selected pharmacovigilance work</h2>
+          <p class="section-subtitle">
+            Scope and methodology below. Product-specific details are
+            confidential — full references are available on request.
+          </p>
+        </div>
+
+        <div class="case-studies-grid">
+
+          <article class="case-study">
+            <h3 class="case-study-title">Risk Management Plans at Scale</h3>
+            <p class="case-study-context">
+              GXP Solutions · Pharmacovigilance · Since Feb 2020
+            </p>
+            <p class="case-study-desc">
+              Prepared more than 50 Risk Management Plans for pharmaceutical
+              products, covering safety concerns, pharmacovigilance
+              activities and risk-minimisation measures, alongside periodic
+              benefit-risk evaluation reports (PBRER) and periodic safety
+              update reports (PSUR).
+            </p>
+            <p class="case-study-impact">
+              <strong>Scope:</strong> 50+ RMPs · PBRER / PSUR ·
+              MedDRA coding · Signal management.
+            </p>
+          </article>
+
+          <article class="case-study">
+            <h3 class="case-study-title">Case Safety Reporting</h3>
+            <p class="case-study-context">
+              GXP Solutions · Pharmacovigilance · Since Feb 2020
+            </p>
+            <p class="case-study-desc">
+              Prepared and submitted Individual Case Safety Reports (ICSR),
+              with MedDRA coding and ADR triage — assessing seriousness,
+              causality, expectedness and reportability — supported by
+              literature and social-media screening for adverse drug
+              reactions.
+            </p>
+            <p class="case-study-impact">
+              <strong>Scope:</strong> ICSR preparation and submission ·
+              MedDRA coding · Literature and social-media screening.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         EXPERIENCE
+         Dates follow the Egyptian Drug Authority certificate
+         (Serial 52627-1, issued 19 Nov 2026) and the CV.
+         If you change them, change the CV too.
+         ============================================ -->
+    <section id="experience" class="section experience">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-tag">Experience</span>
+          <h2 class="section-title">Where I've worked</h2>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <span class="timeline-date">Feb 2020 – Present</span>
+            <h3 class="timeline-title">Freelance Pharmacovigilance Pharmacist</h3>
+            <p class="timeline-company">GXP Solutions · Cairo</p>
+            <p class="timeline-desc">
+              Prepared more than 50 Risk Management Plans (RMPs) and worked
+              on PBRER / PSUR, Individual Case Safety Reports (ICSR),
+              MedDRA coding, signal management, safety communications,
+              literature and social-media screening, and ADR triage.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">Sep 2008 – Oct 2023 &amp; Jul 2024 – Feb 2026</span>
+            <h3 class="timeline-title">Pharmacy Manager</h3>
+            <p class="timeline-company">Dr Sherif Ibrahim Pharmacy · El-Salam, Cairo</p>
+            <p class="timeline-desc">
+              Managed the pharmacy from 17 September 2008 to 18 October 2023,
+              and again from 3 July 2024 to 4 February 2026.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">Aug 2005 – Mar 2008</span>
+            <h3 class="timeline-title">Pharmacy Manager</h3>
+            <p class="timeline-company">Dr George Shawky Pharmacy · El-Zaweya, Cairo</p>
+            <p class="timeline-desc">
+              Managed the pharmacy from 1 August 2005 to 1 March 2008.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">Mar – Aug 2005</span>
+            <h3 class="timeline-title">Pharmacy Manager</h3>
+            <p class="timeline-company">El-Kamal El-Haditha Pharmacy · El-Sharabeya, Cairo</p>
+            <p class="timeline-desc">
+              Managed the pharmacy from 15 March 2005 to 1 August 2005.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">Jul – Dec 2004</span>
+            <h3 class="timeline-title">Pharmacy Manager</h3>
+            <p class="timeline-company">Nashat Pharmacy · Shubra El-Kheima</p>
+            <p class="timeline-desc">
+              Managed the pharmacy from 8 July 2004 to 19 December 2004.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">Mar 2002 – Jul 2004</span>
+            <h3 class="timeline-title">Community Pharmacist</h3>
+            <p class="timeline-company">Maglis El Omah Pharmacy · Shubra El-Kheima</p>
+            <p class="timeline-desc">
+              Community pharmacist from 2 March 2002 to 7 July 2004.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">Jan 2001 – Mar 2002</span>
+            <h3 class="timeline-title">Pharmacist</h3>
+            <p class="timeline-company">Military Service · Egypt</p>
+            <p class="timeline-desc">
+              Pharmacist during military service, from 20 January 2001 to
+              1 March 2002. Service was in Egypt; no further military
+              details are published.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         EDUCATION & CERTIFICATES
+         Titles and dates only, from the printed certificates.
+         Full documents are available on request.
+         ============================================ -->
+    <section id="credentials" class="section credentials">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-tag">Education</span>
+          <h2 class="section-title">Education &amp; Certificates</h2>
+          <p class="section-subtitle">
+            Titles and dates only — full documents are available on request.
+          </p>
+        </div>
+
+        <div class="credentials-grid">
+
+          <div class="credential-card">
+            <span class="credential-title">Bachelor of Pharmacy</span>
+            <span class="credential-source">Cairo University · May 2000 · Grade: Good</span>
+          </div>
+
+          <div class="credential-card">
+            <span class="credential-title">Diploma in Physiology &amp; Biochemistry</span>
+            <span class="credential-source">Suez Canal University · 30 Sep 2010 · Grade: Very Good · 1 year</span>
+          </div>
+
+          <div class="credential-card">
+            <span class="credential-title">Professional Diploma in Therapeutic Nutrition</span>
+            <span class="credential-source">FTRI · May–Aug 2018 · 144 hours</span>
+          </div>
+
+          <div class="credential-card">
+            <span class="credential-title">GxP Solutions Pharmacovigilance Workshop</span>
+            <span class="credential-source">GxP Solutions · February 2020</span>
+          </div>
+
+          <div class="credential-card">
+            <span class="credential-title">QPPVs Pharmacovigilance Training</span>
+            <span class="credential-source">Cairo · 13–14 August 2016</span>
+          </div>
+
+          <div class="credential-card">
+            <span class="credential-title">ATR Pharmacists CME</span>
+            <span class="credential-source">4.00 CME points</span>
+          </div>
+
+          <div class="credential-card">
+            <span class="credential-title">Special Clinical Laboratory Course (SCLC)</span>
+            <span class="credential-source">Al-Academia · 27 Jun–25 Jul 2015 · 40 hours</span>
+          </div>
+
+          <div class="credential-card">
+            <span class="credential-title">Egyptian Drug Authority Certificate</span>
+            <span class="credential-source">Serial 52627-1 · 19 November 2026</span>
+          </div>
+
+          <div class="credential-card">
+            <span class="credential-title">IELTS</span>
+            <span class="credential-source">2011 · English: Very Good</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         CONTACT
+         ============================================ -->
+    <section id="contact" class="section contact">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Let's work together</h2>
+        </div>
+
+        <p class="contact-text">
+          I'm open to <strong>pharmacovigilance, health reporting and
+          pharmacy</strong> roles and collaborations. Drop me a line and
+          I'll get back to you soon.
+        </p>
+
+        <div class="contact-grid">
+
+          <a href="mailto:sim_igy@yahoo.com" class="contact-card">
+            <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" width="28" height="28">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-10 5L2 7"/>
+            </svg>
+            <span class="contact-label">Email</span>
+            <span class="contact-value">sim_igy@yahoo.com</span>
+          </a>
+
+          <a href="https://linkedin.com/in/simigy" target="_blank" rel="noopener" class="contact-card">
+            <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                 fill="currentColor" width="28" height="28">
+              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
+            </svg>
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">linkedin.com/in/simigy</span>
+          </a>
+
+          <a href="https://github.com/Simigy" target="_blank" rel="noopener" class="contact-card">
+            <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                 fill="currentColor" width="28" height="28">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.55v-2.06c-3.2.7-3.87-1.4-3.87-1.4-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.14c0 .3.21.66.8.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/>
+            </svg>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/Simigy</span>
+          </a>
+
+          <a href="tel:+201273546616" class="contact-card">
+            <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" width="28" height="28">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">+20 127 354-6616</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer id="footer" class="footer">
+    <div class="container">
+      <p class="footer-text">
+        © 2026 Dr. Sherif Ibrahim Mourice. Built with HTML, CSS, and JavaScript.
+      </p>
+    </div>
+  </footer>
+
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- Small inline script: theme toggle, mobile menu, back-to-top,
+       reveal-on-scroll, nav highlight. Same element IDs as the dev
+       portfolio, so the behaviour matches. No external script file. -->
+  <script>
+    (function () {
+      var body = document.body;
+
+      var toggle = document.getElementById('themeToggle');
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          var dark = body.getAttribute('data-theme') === 'dark';
+          if (dark) { body.removeAttribute('data-theme'); try { localStorage.setItem('theme', 'light'); } catch (e) {} }
+          else { body.setAttribute('data-theme', 'dark'); try { localStorage.setItem('theme', 'dark'); } catch (e) {} }
+        });
+      }
+
+      var menuToggle = document.getElementById('menuToggle');
+      var navMenu = document.getElementById('navMenu');
+      if (menuToggle && navMenu) {
+        menuToggle.addEventListener('click', function () {
+          var open = navMenu.classList.toggle('open');
+          menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        navMenu.addEventListener('click', function (e) {
+          if (e.target.closest('a')) {
+            navMenu.classList.remove('open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      var topBtn = document.getElementById('backToTop');
+      function onScroll() {
+        if (topBtn) {
+          if (window.scrollY > 400) topBtn.classList.add('visible');
+          else topBtn.classList.remove('visible');
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+      if (topBtn) {
+        topBtn.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      var revealEls = document.querySelectorAll(
+        '.section-header, .about-grid, .skills-grid, .case-studies-grid, .timeline, .credentials-grid, .contact-grid'
+      );
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('revealed');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+        revealEls.forEach(function (el) { io.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add('revealed'); });
+      }
+
+      var links = document.querySelectorAll('.nav-link');
+      var sections = [];
+      links.forEach(function (link) {
+        var id = link.getAttribute('href');
+        if (id && id.charAt(0) === '#') {
+          var sec = document.querySelector(id);
+          if (sec) sections.push({ link: link, sec: sec });
+        }
+      });
+      function onNavScroll() {
+        var pos = window.scrollY + 100;
+        var current = sections[0];
+        sections.forEach(function (item) {
+          if (item.sec.offsetTop <= pos) current = item;
+        });
+        if (current) {
+          links.forEach(function (l) { l.classList.remove('active'); });
+          current.link.classList.add('active');
+        }
+      }
+      window.addEventListener('scroll', onNavScroll, { passive: true });
+
+      window.__portfolioReady = true;
+    })();
+  </script>
+</body>
+</html>
